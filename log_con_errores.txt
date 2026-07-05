@@ -1,0 +1,8 @@
+[INFO] 2025-01-10 User logged in
+[WARNING] Invalid password attempt
+[ERROR] 2025-13-40 Failed to connect to database
+[info] 2025-01-11 User logged out
+[ERROR] Payment gateway timeout
+random line without any format
+[WARNING] 2025-02-30 Disk cleanup started
+[DEBUG] 2025-01-14 Unknown severity level test

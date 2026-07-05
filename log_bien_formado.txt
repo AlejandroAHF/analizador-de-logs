@@ -1,0 +1,7 @@
+[INFO] 2025-01-10 User logged in
+[WARNING] 2025-01-10 Disk space below 20%
+[ERROR] 2025-01-11 Failed to connect to database
+[INFO] 2025-01-11 User logged out
+[ERROR] 2025-01-12 Payment gateway timeout
+[WARNING] 2025-01-12 High memory usage detected
+[INFO] 2025-01-13 Scheduled backup completed
